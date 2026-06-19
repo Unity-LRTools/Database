@@ -1,0 +1,21 @@
+{
+    "name": "com.lrtools.smith.database",
+    "version": "1.0.0",
+    "displayName": "Database-Smith",
+    "description": "Lightweight database for Unity, fully integrated into the editor. Storage via ScriptableObjects, fast access through repositories.",
+    "unity": "2022.3",
+    "licensesUrl": "https://opensource.org/license/mit",
+    "dependencies": {
+      "com.lrtools.utility": "0.6.0"
+    },
+    "keywords": [
+        "LRTools",
+        "Smith",
+        "Database"
+      ],
+      "author": {
+        "name": "Lucas Rossignol",
+        "email": "pro.lucasrossignol@gmail.com"
+      }
+  }
+  

@@ -1,0 +1,18 @@
+{
+    "name": "LRT.Smith.Database.Editor",
+    "rootNamespace": "",
+    "references": [
+        "GUID:9cdb44fbab3afc74a9d461d8d17d8cba",
+        "GUID:65fdd206ccbdc7f4e8a8448c4671ab26",
+        "GUID:b6280c37e0519b44fa8590970750472b"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
